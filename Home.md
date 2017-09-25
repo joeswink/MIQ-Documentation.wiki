@@ -1,1 +1,1 @@
-Welcome to the MIQ-Documentation wiki!
+Here are a few things I documented when setting up CloudForms. More to come. 
